@@ -1,0 +1,28 @@
+{
+  "contract_version": "2.0.0-owner-lock",
+  "plant_name": "Orient Cement Chittapur",
+  "geofence_name": "CHITTAPUR ORIENT",
+  "geofence_type": "IndependentDirectionalGates",
+  "timezone": "Asia/Kolkata",
+  "gate_out": {
+    "latitude": 17.12043914472357,
+    "longitude": 77.12578792282171,
+    "directional_radius_meters": 40.0,
+    "outer_radius_meters": 120.0
+  },
+  "gate_in": {
+    "latitude": 17.12036939427473,
+    "longitude": 77.12637766577495,
+    "directional_radius_meters": 40.0,
+    "outer_radius_meters": 120.0
+  },
+  "rules": {
+    "candidate_radius_meters": 2000.0,
+    "departure_confirm_meters": 300.0,
+    "delivery_min_distance_meters": 5000.0,
+    "debounce_seconds": 120,
+    "min_trip_duration_seconds": 600,
+    "proximity_alone_is_proof": false,
+    "execution_time_as_gate_timestamp": false
+  }
+}

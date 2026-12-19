@@ -1,0 +1,30 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Runtime data, browser sessions, databases, logs, and evidence (NEVER commit)
+runtime/
+output/
+logs/
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Confidential company spreadsheets & reference data (NEVER commit)
+reference/
+*.xlsx
+*.xls
+*.csv
+
+# Secrets & local environment overrides
+.env
+.env.*
+*.key
+*.pem

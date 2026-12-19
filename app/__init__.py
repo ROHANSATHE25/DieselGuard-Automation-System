@@ -1,0 +1,1 @@
+"""DieselGuard desktop application package."""

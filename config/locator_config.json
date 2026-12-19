@@ -1,0 +1,92 @@
+{
+  "auth_indicators": {
+    "authenticated_selectors": [
+      "[data-testid='user-profile']",
+      ".user-profile",
+      "a[href*='playback']",
+      "nav a:has-text('Playback')",
+      "nav a:has-text('Reports')",
+      "button:has-text('Logout')",
+      "header"
+    ],
+    "login_selectors": [
+      "input[type='password']",
+      "button:has-text('Login')",
+      "button:has-text('Sign In')",
+      "form[action*='login']"
+    ]
+  },
+  "vehicle_selector": {
+    "trigger_selectors": [
+      "[data-testid='vehicle-selector']",
+      "input[placeholder*='Vehicle' i]",
+      "input[placeholder*='Registration' i]",
+      "input[placeholder*='Search' i]",
+      "[role='combobox']"
+    ],
+    "search_input_selectors": [
+      "input[placeholder*='Search' i]",
+      "input[placeholder*='Vehicle' i]",
+      "input[type='search']",
+      "[role='combobox'] input"
+    ],
+    "option_selectors": [
+      "[role='option']",
+      "li[role='option']",
+      ".vehicle-option",
+      ".dropdown-item"
+    ],
+    "selected_label_selectors": [
+      "[data-testid='selected-vehicle']",
+      ".selected-vehicle",
+      "[role='combobox']"
+    ]
+  },
+  "date_time_picker": {
+    "open_trigger_selectors": [
+      "[data-testid='date-range-picker']",
+      "input[placeholder*='Date' i]",
+      ".date-range-picker",
+      "button:has-text('Custom')"
+    ],
+    "start_date_selectors": [
+      "input[name='startDate']",
+      "input[placeholder*='From' i]",
+      "input[placeholder*='Start' i]"
+    ],
+    "end_date_selectors": [
+      "input[name='endDate']",
+      "input[placeholder*='To' i]",
+      "input[placeholder*='End' i]"
+    ],
+    "apply_button_selectors": [
+      "button:has-text('Apply')",
+      "button:has-text('APPLY')",
+      "[data-testid='apply-date-range']"
+    ]
+  },
+  "summary_metrics": {
+    "distance_selectors": [
+      "[data-testid='total-distance']",
+      ":text-matches('Distance|Total KM|Trip KM', 'i') >> xpath=.."
+    ],
+    "fuel_selectors": [
+      "[data-testid='fuel-consumed']",
+      ":text-matches('Fuel Consumed|Diesel|Total Fuel', 'i') >> xpath=.."
+    ],
+    "loading_overlays": [
+      ".loading-spinner",
+      ".MuiCircularProgress-root",
+      "[role='progressbar']",
+      ".ant-spin-spinning"
+    ]
+  },
+  "downloads": {
+    "export_button_selectors": [
+      "button:has-text('Export')",
+      "button:has-text('Download')",
+      "[data-testid='export-report']",
+      "a:has-text('Download')"
+    ]
+  }
+}

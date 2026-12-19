@@ -1,0 +1,38 @@
+{
+  "app_id": "DIESELGUARD_V1",
+  "app_title": "DieselGuard — Fleet Diesel Tracking",
+  "timezone": "Asia/Kolkata",
+  "fleet_edge": {
+    "base_url": "https://fleetedge.home.tatamotors/fms/track",
+    "login_url": "https://fleetedge.home.tatamotors/auth/login",
+    "playback_url": "https://fleetedge.home.tatamotors/fms/track/track-playback/MAT566240T1H23431",
+    "reports_url": "https://fleetedge.home.tatamotors/fms/reports",
+    "navigation_timeout_ms": 45000,
+    "action_timeout_ms": 20000,
+    "apply_refresh_timeout_ms": 30000,
+    "max_range_days": 7,
+    "default_lookback_days": 7,
+    "max_lookback_days": 14
+  },
+  "paths": {
+    "reference_workbook": "reference/TRACKING DIESEL.xlsx",
+    "runtime_dir": "runtime",
+    "browser_profile_dir": "runtime/browser_profile",
+    "database_path": "runtime/database/dieselguard.db",
+    "checkpoints_dir": "runtime/checkpoints",
+    "evidence_dir": "runtime/evidence",
+    "logs_dir": "runtime/logs",
+    "downloads_dir": "runtime/downloads",
+    "temp_dir": "runtime/temporary",
+    "output_dir_name": "DieselGuard Reports",
+    "output_filename_prefix": "TRACKING DIESEL"
+  },
+  "execution": {
+    "max_vehicle_retries": 2,
+    "max_excel_lock_retries": 5,
+    "excel_lock_retry_delay_seconds": 3.0,
+    "circuit_breaker_threshold": 8,
+    "worker_concurrency": 1,
+    "extraction_version": "1.1.0-live-verified"
+  }
+}
